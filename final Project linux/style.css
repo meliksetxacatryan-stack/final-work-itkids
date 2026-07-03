@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(images/reg-bg.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.container {
+    font-family: "ubuntu", sans-serif;
+    display: flex;
+    text-align: center;
+    height: 400px;
+    width: 500px;
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.361);
+    backdrop-filter: blur(10px);
+    
+}
+
+.input-reg{
+    margin: 20px;
+    font-family: "ubuntu", sans-serif;
+    border-radius: 20px;
+    border: none;
+    height: 70px;
+    display: flex;
+    padding: 15px;
+
+}
+.button-reg{
+    margin: 20px;
+    font-family: "ubuntu", sans-serif;
+    border-radius: 20px;
+    border: none;
+    height: 70px;
+}
+
+title{
+    font-family: "ubuntu", sans-serif;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 40px;
+}

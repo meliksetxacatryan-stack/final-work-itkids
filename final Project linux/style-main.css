@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(images/reg-bg.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.container {
+    font-family: "ubuntu", sans-serif;
+    display: flex;
+    text-align: center;
+    height: 2060px;
+    width: 1440px;
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.361);
+    backdrop-filter: blur(10px);
+    margin: 25px;
+    
+}
+
+h1 {
+    font-size: 50px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.p2 {
+    font-size: 20px;
+    color: #000000;
+    margin: 20px;
+
+}
